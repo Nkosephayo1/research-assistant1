@@ -1,0 +1,8 @@
+config.py
+
+__pycache__/
+uploads/
+temp_uploads/
+reports/
+data/
+
